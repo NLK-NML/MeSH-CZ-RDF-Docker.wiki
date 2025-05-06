@@ -1,8 +1,8 @@
-# Publish MeSH-CZ using SPARQL server
+# Publish MeSH-CZ RDF dataset using SPARQL server
 
 This project is primarily intended for testing.
 
-For production deployment is necessary:
+For production deployment is necessary at least:
 - setup a proxy for the query endpoint and
 - setup authorization for the Admin GUI using the proxy or
 - setup [Fuseki Authentication](https://jena.apache.org/documentation/fuseki2/fuseki-data-access-control.html#authentication)
@@ -43,7 +43,7 @@ When the Docker Desktop is running you can use the following commands.
 ## Re-build the image
 
      docker build -t fuseki:meshcz . --no-cache
-	 docker build -t fuseki:meshcz . --no-cache --build-arg MESH_YEAR=2026
+     docker build -t fuseki:meshcz . --no-cache --build-arg MESH_YEAR=2026
 
 ## Run the container - debug
 
