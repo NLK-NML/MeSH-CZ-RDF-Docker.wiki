@@ -30,45 +30,45 @@ https://github.com/NLK-NML/MeSH-CZ-RDF-Docker/archive/refs/heads/main.zip
 
       git clone https://github.com/NLK-NML/MeSH-CZ-RDF-Docker.git
 
-## Start Docker Desktop
+# Start Docker Desktop
 
 When the Docker Desktop is running you can use the following commands.
 
-### Build the image
+## Build the image
 
      docker build -t fuseki:meshcz .
 
-### Re-build the image
+## Re-build the image
 
      docker build -t fuseki:meshcz . --no-cache
 	 docker build -t fuseki:meshcz . --no-cache --build-arg MESH_YEAR=2026
 
-### Run the container - debug
+## Run the container - debug
 
      docker-compose up
 
 > Press CTRL+C to stop
 
-### Run the container as service
+## Run the container as service
 
      docker-compose up -d
 
-### Stop the container
+## Stop the container
 
      docker-compose down
 
-### Install the container
+## Debug
+
+     docker exec -it fuseki-meshcz sh
+
+# Install the container
 
 	 docker run -d -p 3030:3030 --name fuseki_meshcz_prod fuseki:meshcz
 
-### Start/stop the container
+## Start/stop the container
 
 	 docker start fuseki_meshcz_prod
 	 docker stop fuseki_meshcz_prod
-
-### Debug
-
-     docker exec -it fuseki-meshcz sh
 
 # Run some queries
 
