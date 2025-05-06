@@ -1,5 +1,7 @@
 # Publish MeSH-CZ using SPARQL server
 
+This project is primarily intended for testing.
+
 For production deployment is necessary:
 - setup a proxy for the query endpoint and
 - setup authorization for the Admin GUI using the proxy or
