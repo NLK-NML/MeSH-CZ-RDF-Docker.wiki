@@ -5,7 +5,7 @@ For production deployment is necessary:
 - setup authorization for the Admin GUI using the proxy or
 - setup [Fuseki Authentication](https://jena.apache.org/documentation/fuseki2/fuseki-data-access-control.html#authentication)
 
-## Prerequisites
+# Prerequisites
 
 The fuseki:meshcz Docker image requires 8GB of RAM.
 If your system does not have enough memory, modify in the Dockerfile accordingly:
@@ -15,7 +15,7 @@ If your system does not have enough memory, modify in the Dockerfile accordingly
 
 Install the following tools if not available on your system.
 
-### Docker Desktop
+## Docker Desktop
 
 https://www.docker.com/products/docker-desktop/
 
