@@ -111,6 +111,15 @@ LIMIT 10
 ```
 
 ```
+SELECT ?p (COUNT(*) AS ?count)
+WHERE {
+  ?s ?p ?o .
+}
+GROUP BY ?p
+ORDER BY DESC(?p)
+```
+
+```
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
