@@ -116,7 +116,7 @@ WHERE {
   ?s ?p ?o .
 }
 GROUP BY ?p
-ORDER BY DESC(?p)
+ORDER BY ?p
 ```
 
 ```
