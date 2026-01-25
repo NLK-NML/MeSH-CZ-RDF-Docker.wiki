@@ -42,7 +42,12 @@ When the Docker Desktop is running you can use the following commands - run from
 
 ## Build the images
 
+### Fuseki
+
      docker build -t fuseki:meshcz ./fuseki
+
+### Skosmos
+
      docker build -t fuseki:meshcz ./skosmos
 
 ## Re-build the image
