@@ -44,16 +44,16 @@ When the Docker Desktop is running you can use the following commands - run from
 
 ### Fuseki
 
-     docker build -t fuseki:meshcz ./fuseki
+     docker build -t meshcz-fuseki ./fuseki
 
 ### Skosmos
 
-     docker build -t fuseki:meshcz ./skosmos
+     docker build -t meshcz-skosmos ./skosmos
 
-## Re-build the image
+## Re-build an image
 
-     docker build -t fuseki:meshcz ./fuseki --no-cache
-     docker build -t fuseki:meshcz ./fuseki --no-cache --build-arg MESH_YEAR=2026
+     docker build -t meshcz-fuseki ./fuseki --no-cache
+     docker build -t meshcz-fuseki ./fuseki --no-cache --build-arg MESH_YEAR=2026
 
 ## Run the container - debug
 
@@ -71,19 +71,19 @@ When the Docker Desktop is running you can use the following commands - run from
 
 # Install the container
 
-	 docker run -d -p 3030:3030 --name fuseki_meshcz_prod fuseki:meshcz
+	 docker run -d -p 3030:3030 --name meshcz_fuseki meshcz-fuseki
+         docker run -d -p 8080:80 --name meshcz_skosmos meshcz-skosmos 
 
 ## Start/stop the container
 
-	 docker start fuseki_meshcz_prod
-	 docker stop fuseki_meshcz_prod
+	 docker start meshcz_fuseki 
+	 docker stop meshcz_skosmos 
 
 ## Debug
 
-     docker exec -it fuseki-meshcz sh
+     docker exec -it fuseki_meshcz sh
 
 # Run some queries
-
 
 ## Admin GUI
 
