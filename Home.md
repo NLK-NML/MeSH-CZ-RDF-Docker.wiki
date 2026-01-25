@@ -1,4 +1,4 @@
-# Publish MeSH-CZ RDF dataset using SPARQL server
+# Publish MeSH-CZ RDF datasets using SPARQL server
 
 This project is primarily intended for testing.
 
