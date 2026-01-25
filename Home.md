@@ -38,11 +38,13 @@ https://github.com/NLK-NML/MeSH-CZ-RDF-Docker/archive/refs/heads/main.zip
 
 # Start Docker Desktop
 
-When the Docker Desktop is running you can use the following commands.
+When the Docker Desktop is running you can use the following commands - run from the repo root !
 
-## Build the image
+## Build the images
 
-     docker build -t fuseki:meshcz .
+     docker build -t fuseki:meshcz ./fuseki
+
+     docker build -t fuseki:meshcz ./skosmos
 
 ## Re-build the image
 
@@ -78,21 +80,10 @@ When the Docker Desktop is running you can use the following commands.
 
 # Run some queries
 
-## Prefixes
-
-```
-PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
-PREFIX owl:  <http://www.w3.org/2002/07/owl#>
-PREFIX meshv:  <http://id.nlm.nih.gov/mesh/vocab#>
-PREFIX mesh:   <http://id.nlm.nih.gov/mesh/>
-PREFIX text:   <http://jena.apache.org/text#>
-PREFIX meshx:  <http://mesh.medvik.cz/link/>
-PREFIX mesht:  <http://www.medvik.cz/schema/mesh/vocab/#>
-```
 
 ## Admin GUI
+
+http://127.0.0.1:3030/#/
 
 http://127.0.0.1:3030/#/dataset/meshcz/query
 
