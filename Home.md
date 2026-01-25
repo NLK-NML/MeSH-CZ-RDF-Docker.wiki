@@ -69,10 +69,6 @@ When the Docker Desktop is running you can use the following commands - run from
 
      docker-compose down
 
-## Debug
-
-     docker exec -it fuseki-meshcz sh
-
 # Install the container
 
 	 docker run -d -p 3030:3030 --name fuseki_meshcz_prod fuseki:meshcz
@@ -81,6 +77,10 @@ When the Docker Desktop is running you can use the following commands - run from
 
 	 docker start fuseki_meshcz_prod
 	 docker stop fuseki_meshcz_prod
+
+## Debug
+
+     docker exec -it fuseki-meshcz sh
 
 # Run some queries
 
