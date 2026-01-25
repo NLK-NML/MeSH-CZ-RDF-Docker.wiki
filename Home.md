@@ -43,13 +43,12 @@ When the Docker Desktop is running you can use the following commands - run from
 ## Build the images
 
      docker build -t fuseki:meshcz ./fuseki
-
      docker build -t fuseki:meshcz ./skosmos
 
 ## Re-build the image
 
-     docker build -t fuseki:meshcz . --no-cache
-     docker build -t fuseki:meshcz . --no-cache --build-arg MESH_YEAR=2026
+     docker build -t fuseki:meshcz ./fuseki --no-cache
+     docker build -t fuseki:meshcz ./fuseki --no-cache --build-arg MESH_YEAR=2026
 
 ## Run the container - debug
 
