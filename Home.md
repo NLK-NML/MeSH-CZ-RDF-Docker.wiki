@@ -7,6 +7,10 @@ For production deployment is necessary at least:
 - setup authorization for the Admin GUI using the proxy or
 - setup [Fuseki Authentication](https://jena.apache.org/documentation/fuseki2/fuseki-data-access-control.html#authentication)
 
+# MeSH-CZ RDF and SKOS Datasets
+
+- see https://github.com/NLK-NML/MeSH-CZ-RDF/releases
+
 # Prerequisites
 
 The fuseki:meshcz Docker image requires 8GB of RAM.
