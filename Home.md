@@ -1,9 +1,14 @@
 # Publish MeSH-CZ RDF datasets using SPARQL server
 
-This project is primarily intended for testing.
+This project is **primarily intended for testing**.
+
+This repo installs standalone Docker containers to deploy:
+
+1. [Apache Jena Fuseki](https://jena.apache.org/documentation/fuseki2/index.html) server with MeSH-CZ RDF & SKOS datasets
+2. [Skosmos](https://skosmos.org/) for accessing the MeSH-CZ as SKOS
 
 For production deployment is necessary at least:
-- setup a proxy for the query endpoint and
+- setup a proxy for the Fuseki query endpoint and to Skosmos instance 
 - setup authorization for the Admin GUI using the proxy or
 - setup [Fuseki Authentication](https://jena.apache.org/documentation/fuseki2/fuseki-data-access-control.html#authentication)
 
