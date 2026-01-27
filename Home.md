@@ -43,7 +43,7 @@ https://github.com/NLK-NML/MeSH-CZ-RDF-Docker/archive/refs/heads/main.zip
 
 # Start Docker Desktop
 
-When the Docker Desktop is running you can use the following commands - run from the repo root !
+When the Docker Desktop is running you can use the following commands - **run from the repo root !**
 
 ## Build the images
 
