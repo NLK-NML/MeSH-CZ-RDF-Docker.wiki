@@ -59,7 +59,9 @@ When the Docker Desktop is running you can use the following commands - **run fr
 
      docker-compose up
 
-Enjoy Skosmos: http://localhost:8080/
+Access Skosmos: http://localhost:8080/
+
+Access Fuseki: http://localhost:3030/#/
 
 > To stop press CTRL+C
 
@@ -92,13 +94,11 @@ Enjoy Skosmos: http://localhost:8080/
 
      docker exec -it fuseki_meshcz sh
 
-# Run some queries
+# Try Fuseki
 
 ## Admin GUI
 
-http://127.0.0.1:3030/#/
-
-http://127.0.0.1:3030/#/dataset/meshcz/query
+http://localhost:3030/#/dataset/meshcz/query
 
 ```
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
