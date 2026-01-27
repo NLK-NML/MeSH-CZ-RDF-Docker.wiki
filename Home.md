@@ -14,7 +14,7 @@ For production deployment is necessary at least:
 
 # MeSH-CZ RDF and SKOS Datasets
 
-- see https://github.com/NLK-NML/MeSH-CZ-RDF/releases
+- see https://github.com/NLK-NML/MeSH-CZ-RDF/tree/main/meshcz
 
 # Prerequisites
 
