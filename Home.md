@@ -59,11 +59,15 @@ When the Docker Desktop is running you can use the following commands - run from
 
      docker-compose up
 
-> Press CTRL+C to stop
+Enjoy Skosmos: http://localhost:8080/
+
+> To stop press CTRL+C
 
 ## Re-build an image
 
+     docker build -t meshcz-skosmos ./skosmos --no-cache
      docker build -t meshcz-fuseki ./fuseki --no-cache
+
      docker build -t meshcz-fuseki ./fuseki --no-cache --build-arg MESH_YEAR=2026
 
 ## Run the container as service
