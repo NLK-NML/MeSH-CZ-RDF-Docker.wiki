@@ -1,4 +1,4 @@
-# Publish MeSH-CZ RDF datasets using SPARQL server
+# Explore MeSH-CZ RDF datasets using SPARQL server and SKOS browser 
 
 This project is **primarily intended for testing**.
 
