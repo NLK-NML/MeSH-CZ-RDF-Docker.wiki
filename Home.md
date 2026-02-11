@@ -2,7 +2,7 @@
 
 This project is **primarily intended for testing**.
 
-This repo installs standalone Docker containers to deploy:
+This repo provides Docker files to deploy:
 
 1. [Apache Jena Fuseki](https://jena.apache.org/documentation/fuseki2/index.html) server with MeSH-CZ RDF & SKOS datasets
 2. [Skosmos](https://skosmos.org/) for browsing and querying the MeSH-CZ SKOS dataset
