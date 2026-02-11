@@ -45,50 +45,43 @@ https://github.com/NLK-NML/MeSH-CZ-RDF-Docker/archive/refs/heads/main.zip
 
 When the Docker Desktop is running you can use the following commands - **run from the repo root !**
 
-## Build the images
+## Build & run
 
-### Fuseki
+### Jena Fuseki
 
-     docker build -t meshcz-fuseki ./fuseki
+1. Build:
 
-### Skosmos
+- on a Windows host:
 
-     docker build -t meshcz-skosmos ./skosmos
+      docker compose --file docker-fuseki.yaml --profile staging-winhost up --build
 
-## Run the container - debug
+- on a Linux host:
 
-     docker-compose up
+      docker compose --file docker-fuseki.yaml --profile staging up --build
 
-Access Skosmos: http://localhost:8080/
+2. Run:
+
+       docker compose --file docker-fuseki.yaml --profile server up fuseki
 
 Access Fuseki: http://localhost:3030/#/
 
+### Skosmos
+
+1. Build:
+
+       docker-compose -f docker-skosmos.yaml up --build
+
+Re-build:
+
+     docker-compose -f docker-skosmos.yaml build --no-cache
+
+2. Run:
+
+       docker-compose -f docker-skosmos.yaml up
+
+Access Skosmos: http://localhost:8080/
+
 > To stop press CTRL+C
-
-## Re-build an image
-
-     docker build -t meshcz-skosmos ./skosmos --no-cache
-     docker build -t meshcz-fuseki ./fuseki --no-cache
-
-     docker build -t meshcz-fuseki ./fuseki --no-cache --build-arg MESH_YEAR=2026
-
-## Run the container as service
-
-     docker-compose up -d
-
-## Stop the container
-
-     docker-compose down
-
-# Install the container
-
-	 docker run -d -p 3030:3030 --name meshcz_fuseki meshcz-fuseki
-         docker run -d -p 8080:80 --name meshcz_skosmos meshcz-skosmos 
-
-## Start/stop the container
-
-	 docker start meshcz_fuseki 
-	 docker stop meshcz_skosmos 
 
 ## Debug
 
@@ -98,7 +91,7 @@ Access Fuseki: http://localhost:3030/#/
 
 ## Admin GUI
 
-http://localhost:3030/#/dataset/meshcz/query
+http://localhost:3030/#/
 
 ```
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
